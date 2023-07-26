@@ -39,9 +39,9 @@ When using this bot in the group, it stores any prayer-related information under
 1. Type /start
 1. You can now use the bot by using the commands above. On its prompts, reply to its message to communicate with the bot. Below will demonstrate the same example in **Getting Started - Your own chat**
 
-### Adding your first request
-### Adding your first prayer
-### Adding your first answered prayer
+### Adding your first request in a group
+### Adding your first prayer in a group
+### Adding your first answered prayer in a group
 
 ## Some useful tips
 
